@@ -1,0 +1,29 @@
+# Binary
+tg-claude-bridge
+dist/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Go
+tmp/
+
+# Claude Code / MCP
+.claude/
+.serena/
